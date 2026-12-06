@@ -30,3 +30,4 @@ export const CH = [['..y..y..y..','..k..k..k..','.kkkkkkkkk.','..kyyyyyk..','...
 /* ---- ไอคอนในหน้าต่าง Partner: กุญแจ + ประกาย ---- */
 export const LK = [['..kkkk..','.kk..kk.','.k....k.','.k....k.','kkkkkkkk','kkkkkkkk','kkk..kkk','kkk..kkk','kkkkkkkk','kkkkkkkk'], { k: "#fff" }];
 export const SPK = [['..k..','..k..','kkkkk','..k..','..k..'], { k: K }];
+export const MOT = [['..k...k...k.','.k...k...k..','k...k...k...'], { k: "#e98a9b" }];

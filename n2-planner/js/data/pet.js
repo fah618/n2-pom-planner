@@ -1,10 +1,9 @@
-import { PUP, PUP2, POM, C1, C2, C3 } from "./sprites.js";
-
-/* ร่างของน้องหมา: at = จำนวนขนมสะสมที่ต้องใช้, w = ความกว้างตอนแสดง */
+/* ร่างของน้องหมา: at = จำนวนขนมสะสมที่ต้องใช้, w = ความกว้างตอนแสดง, img = ไฟล์ SVG ของร่างนั้น
+   (อยากเปลี่ยนรูป แค่ทับไฟล์ใน assets/images/ ด้วยชื่อเดิม) */
 export const STG = [
-  { n: "Baby Fluff", at: 0,   w: 84,  s: [PUP,  C1] },
-  { n: "Heart Teen", at: 100, w: 116, s: [PUP2, C2] },
-  { n: "Sakura Pom", at: 300, w: 160, s: [POM,  C3] },
+  { n: "Baby Fluff", at: 0,   w: 84,  img: "assets/images/pup1.svg" },
+  { n: "Heart Teen", at: 100, w: 116, img: "assets/images/pup2.svg" },
+  { n: "Sakura Pom", at: 300, w: 160, img: "assets/images/pup3.svg" },
 ];
 
 /* คำพูดในบับเบิล แยกตามระดับความอิ่ม */
