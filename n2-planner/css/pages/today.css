@@ -1,0 +1,11 @@
+/* หน้า Today: รายการ quest */
+.task{position:relative;display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:2px dashed var(--line);cursor:pointer}
+.task:last-child{border:0}
+.task input{position:absolute;opacity:0;width:1px;height:1px}
+.task b{display:block}
+.task>div>span{font-size:13px;color:var(--mute)}
+
+.hbox{width:30px;height:30px;flex:none;fill:#fff;stroke:var(--ink);stroke-width:1.5;stroke-linejoin:miter;shape-rendering:crispEdges}
+.task input:checked+.hbox{fill:var(--acc);stroke:var(--acc)}
+.hbox.pop{animation:pop .5s steps(5)}
+@keyframes pop{0%{transform:scale(1)}35%{transform:scale(1.6) rotate(-10deg)}65%{transform:scale(.85) rotate(6deg)}100%{transform:scale(1)}}

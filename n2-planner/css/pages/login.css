@@ -1,0 +1,12 @@
+/* หน้าล็อกอิน (เต็มจอ) */
+.lg{position:fixed;inset:0;z-index:70;background:var(--bg);display:flex;align-items:center;justify-content:center;padding:max(16px,env(safe-area-inset-top,0px)) 16px max(16px,env(safe-area-inset-bottom,0px));overflow-y:auto}
+.lg-box{width:100%;max-width:380px;background:var(--card);border:4px solid var(--ink);box-shadow:0 0 0 4px #fff,6px 6px 0 4px var(--acc);padding:20px 18px;text-align:center}
+.lg-pet{display:flex;justify-content:center;margin-bottom:6px}
+.lg-tabs{display:flex;margin:14px 0 12px}
+.lg-tabs button{flex:1;border:3px solid var(--ink);background:#fff;color:var(--mute);font:inherit;padding:8px 0;border-radius:0}
+.lg-tabs button+button{border-left:0}
+.lg-tabs button.on{background:var(--acc);color:#fff;font-weight:700}
+.lg input{display:block;width:100%;margin-bottom:10px;font:inherit;padding:10px;border:3px solid var(--ink);background:#fff;color:var(--ink);border-radius:0}
+.lg .btn{width:100%}
+.lg-msg{min-height:20px;margin-top:10px;font-size:13px;color:var(--acc)}
+.lg-link{display:block;margin:10px auto 0;border:0;background:none;color:var(--mute);font:inherit;font-size:13px;text-decoration:underline}

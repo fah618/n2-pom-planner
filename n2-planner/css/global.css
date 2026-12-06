@@ -1,0 +1,13 @@
+/* reset + พื้นฐานของทั้งเว็บ */
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Pixelify Sans","DotGothic16",system-ui,sans-serif;line-height:1.45;padding-bottom:84px}
+h1{font-size:24px;margin:0}
+h2{font-size:18px;margin:18px 0 8px}
+.sub{color:var(--mute);font-size:13px}
+.row{display:flex;gap:10px;align-items:center;justify-content:space-between}
+.big{font-size:32px;font-weight:700;color:var(--acc);line-height:1.1}
+input[type=date]{font:inherit;padding:6px;border:3px solid var(--ink);background:#fff;color:var(--ink)}
+input[type=email]{font:inherit;padding:6px;border:3px solid var(--ink);background:#fff;color:var(--ink);min-width:0;flex:1}
+[hidden]{display:none!important}

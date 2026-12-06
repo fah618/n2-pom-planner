@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7d6c6">
+<title>N2 Planner</title>
+
+<!-- favicon = มาสคอตน้องหมา -->
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;700&family=DotGothic16&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/global.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/pages/today.css">
+<link rel="stylesheet" href="css/pages/pet.css">
+<link rel="stylesheet" href="css/pages/settings.css">
+<link rel="stylesheet" href="css/pages/timer.css">
+<link rel="stylesheet" href="css/pages/login.css">
+</head>
+<body>
+<main>
+<div class="hd"><span id="logo"></span><div><h1>N2 Planner</h1><div class="sub">7 months to N2, together</div></div></div>
+
+<section class="pg on" id="p-today">
+ <div class="card">
+  <div class="row"><div><div class="sub">Exam countdown</div><div class="big" id="days">0</div><div class="sub">days</div></div>
+  <div style="text-align:right"><div class="sub">Streak</div><div class="big" id="streak">0</div><div class="sub">days in a row</div></div></div>
+  <div class="bar"><i id="timebar"></i></div>
+  <div class="sub" id="phaseNow" style="margin-top:8px"></div>
+ </div>
+ <h2>Today’s quests <span class="sub" id="todayStat"></span></h2>
+ <div class="card" id="tasks"></div>
+ <div class="sub">Tap a quest to start its timer (Speaking with Amiko you can just tick off). About 1.5 hours a day. On days off, add old exam papers if you feel like it.</div>
+</section>
+
+<section class="pg" id="p-pet">
+ <div class="row" style="margin:18px 0 8px"><h2 style="margin:0">Your pup</h2><button class="btn sm" id="pvBtn">Preview forms</button></div>
+ <div class="room" id="room"><div class="win" id="win"></div><div class="deco" id="deco"></div><div class="rug"></div><div class="aura"></div><div class="petw"><div class="bub" id="bub"></div><div class="pet" id="pet"></div></div></div>
+ <div class="card">
+  <div class="row"><b id="stName"></b><span class="sub" id="stNext"></span></div>
+  <div class="bar"><i id="grow"></i></div>
+  <div class="row" style="margin-top:12px"><b>Full</b><span class="sub" id="fullTx"></span></div>
+  <div class="bar"><i id="full"></i></div>
+ </div>
+ <div class="card row"><div><b>Treats</b><div class="sub inv" id="inv"></div></div><button class="btn" id="feed">Feed</button></div>
+ 
+</section>
+
+<section class="pg" id="p-set">
+ <h2>Settings</h2>
+ <div class="card"><div class="row"><span>Start date</span><input type="date" id="start"></div>
+ <div class="row" style="margin-top:10px"><span>Exam date</span><input type="date" id="exam"></div>
+ <div class="sub" style="margin-top:8px">Set to July 2027 for now. Check the real exam date on the JLPT site and update it here.</div></div>
+ <div class="card" id="acct" hidden>
+  <b>Account</b>
+  <div id="acctOut">
+   <div class="sub" style="margin:6px 0 8px">Log in to keep your save on every device.</div>
+   <button class="btn sm" id="openLogin">Log in</button>
+  </div>
+  <div id="acctIn" hidden>
+   <div class="row" style="margin-top:6px"><span id="who" class="sub"></span><button class="btn sm" id="outBtn">Log out</button></div>
+  </div>
+  <div class="sub" id="acctMsg" style="margin-top:8px"></div>
+ </div>
+ <div class="card"><div class="row"><span>Quests cleared</span><b id="total">0</b></div></div>
+</section>
+</main>
+
+<!-- หน้าล็อกอิน -->
+<div class="lg" id="login" hidden>
+ <div class="lg-box">
+  <div class="lg-pet" id="lgPet"></div>
+  <h1>N2 Planner</h1>
+  <div class="sub">7 months to N2, together</div>
+  <div id="lgLoad" class="sub" style="margin:24px 0">Loading…</div>
+  <div id="lgBody" hidden>
+   <div class="lg-tabs"><button id="lgTabIn" class="on">Log in</button><button id="lgTabUp">Sign up</button></div>
+   <input type="email" id="lgEmail" placeholder="Email" autocomplete="email">
+   <input type="password" id="lgPw" placeholder="Password" autocomplete="current-password">
+   <button class="btn" id="lgGo">Log in</button>
+   <button class="btn sm" id="lgGg" style="margin-top:10px;width:100%" hidden>Continue with Google</button>
+   <div class="lg-msg" id="lgMsg"></div>
+   <button class="lg-link" id="lgGuest">Continue without account</button>
+  </div>
+ </div>
+</div>
+
+<!-- หน้าจับเวลา (เปิดตอนกด quest) -->
+<div class="tm" id="timer" hidden>
+ <div class="tm-box">
+  <div class="sub" id="tmTask"></div>
+  <div class="tm-pom"><div class="petw"><div class="bub" id="tmBub"></div><div class="pet" id="tmPet"></div></div></div>
+  <div class="big tm-time" id="tmTime">00:00</div>
+  <div class="bar"><i id="tmBar"></i></div>
+  <div class="tm-btns"><button class="btn" id="tmPause">Pause</button><button class="btn sm" id="tmQuit">Quit</button></div>
+ </div>
+</div>
+
+<nav>
+<button data-p="today" class="on"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>Today</button>
+<button data-p="pet"><svg viewBox="0 0 24 24"><circle cx="7" cy="9" r="2"/><circle cx="12" cy="6" r="2"/><circle cx="17" cy="9" r="2"/><path d="M12 12c-4 0-6 3-6 5.500S8 20 12 20s6-.5 6-2.500S16 12 12 12z"/></svg>Pup</button>
+<button data-p="set"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>Settings</button>
+</nav>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

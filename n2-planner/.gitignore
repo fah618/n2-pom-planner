@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
+.idea/
+
+# deps / build (เผื่ออนาคตใช้ npm)
+node_modules/
+dist/
+.env
+.env.*
+
+# vercel
+.vercel
+
+# readme
+README.md

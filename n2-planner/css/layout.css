@@ -1,0 +1,12 @@
+/* โครงหน้า: กรอบหลัก, header, การสลับหน้า, แถบเมนูล่าง */
+main{position:relative;width:calc(100% - 28px);max-width:540px;margin:14px auto;padding:18px 16px;min-height:calc(100vh - 110px);border:4px solid var(--ink);box-shadow:0 0 0 4px #fff,0 0 0 8px var(--ink);background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='260' shape-rendering='crispEdges' fill='%23f9cdd3'%3E%3Cpath d='M4 0h8v4H4zM16 0h8v4h-8zM0 4h28v8H0zM4 12h20v4H4zM8 16h12v4H8zM12 20h4v4h-4z' transform='translate(30 30)'/%3E%3Cpath d='M4 0h8v4H4zM16 0h8v4h-8zM0 4h28v8H0zM4 12h20v4H4zM8 16h12v4H8zM12 20h4v4h-4z' transform='translate(160 100)'/%3E%3Cpath d='M4 0h8v4H4zM16 0h8v4h-8zM0 4h28v8H0zM4 12h20v4H4zM8 16h12v4H8zM12 20h4v4h-4z' transform='translate(70 180)'/%3E%3C/svg%3E")}
+.hd{display:flex;align-items:center;gap:12px}
+#logo{display:flex}
+.pg{display:none}
+.pg.on{display:block}
+
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:#fff;border-top:4px solid var(--ink);padding-bottom:env(safe-area-inset-bottom,0px)}
+nav button{flex:1;border:0;background:none;color:var(--mute);padding:10px 4px;font:inherit;font-size:13px}
+nav button.on{color:var(--acc);font-weight:700}
+nav svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:square;stroke-linejoin:miter;display:block;margin:0 auto 2px}
+nav button.on svg{fill:var(--acc2)}
