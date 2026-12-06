@@ -1,5 +1,5 @@
 import { $ } from "../utils/dom.js";
-import { px } from "../utils/pixel.js";
+import { pup } from "../utils/pixel.js";
 import { STG, TIMER_MSG as M } from "../data/pet.js";
 import { stage } from "../data/state.js";
 
@@ -64,7 +64,7 @@ export function openTimer(task, done) {
   endAt = Date.now() + left * 1000;
   $("tmTask").textContent = `${task.t} · ${task.m} min`;
   const st = STG[stage()];   // น้องหมาร่างปัจจุบันตาม progress
-  $("tmPet").innerHTML = px(st.s[0], st.s[1], Math.min(st.w, 150));
+  $("tmPet").innerHTML = pup(st.img, Math.min(st.w, 150));
   $("tmPause").textContent = "Pause";
   $("tmQuit").hidden = false;
   $("timer").hidden = false;

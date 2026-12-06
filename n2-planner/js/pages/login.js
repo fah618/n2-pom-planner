@@ -1,5 +1,5 @@
 import { $ } from "../utils/dom.js";
-import { px } from "../utils/pixel.js";
+import { pup } from "../utils/pixel.js";
 import { STG } from "../data/pet.js";
 import { stage } from "../data/state.js";
 import { CONFIG } from "../config.js";
@@ -24,7 +24,7 @@ function setMode(m) {
 /* เรียกก่อน initSync: ถ้าเปิดระบบ cloud และไม่ใช่ guest -> โชว์หน้าล็อกอินแบบ "กำลังเช็ค" กันหน้าแอปวูบ */
 export function initLogin() {
   const st = STG[stage()];
-  $("lgPet").innerHTML = px(st.s[0], st.s[1], Math.min(st.w, 130));
+  $("lgPet").innerHTML = pup(st.img, Math.min(st.w, 130));
   $("lgGg").hidden = !CONFIG.googleLogin;
   if (syncEnabled && !isGuest()) { $("login").hidden = false; $("lgBody").hidden = true; $("lgLoad").hidden = false; }
 

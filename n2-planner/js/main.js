@@ -1,6 +1,6 @@
 import { $ } from "./utils/dom.js";
-import { px } from "./utils/pixel.js";
-import { PUP, C1 } from "./data/sprites.js";
+import { pup } from "./utils/pixel.js";
+import { STG } from "./data/pet.js";
 import { initNav } from "./components/nav.js";
 import { renderToday, initToday } from "./pages/today.js";
 import { renderPet, initPet } from "./pages/pet.js";
@@ -16,7 +16,7 @@ function render() {
 }
 
 /* มาสคอตมุมซ้ายบน (ตัวเดียวกับ favicon) */
-$("logo").innerHTML = px(PUP, C1, 66);
+$("logo").innerHTML = pup(STG[0].img, 66);
 
 initNav();
 initTimer();

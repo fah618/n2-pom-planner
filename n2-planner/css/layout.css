@@ -6,7 +6,7 @@ main{position:relative;width:calc(100% - 28px);max-width:540px;margin:14px auto;
 .pg.on{display:block}
 
 nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:#fff;border-top:4px solid var(--ink);padding-bottom:env(safe-area-inset-bottom,0px)}
-nav button{flex:1;border:0;background:none;color:var(--mute);padding:10px 4px;font:inherit;font-size:13px}
-nav button.on{color:var(--acc);font-weight:700}
+nav button{flex:1;border:0;background:none;color:var(--mute);padding:10px 4px;font:inherit;font-size:8px}
+nav button.on{color:var(--acc)}
 nav svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:square;stroke-linejoin:miter;display:block;margin:0 auto 2px}
 nav button.on svg{fill:var(--acc2)}
