@@ -64,7 +64,7 @@ async function submit() {
   try {
     const { data, error } = mode == "in" ? await signIn(email, pw) : await signUp(email, pw);
     if (error) $("lgMsg").textContent = error.message;
-    else if (mode == "up" && !data.session) $("lgMsg").textContent = "Account created! If Supabase still asks for email confirmation, turn it off (see README), then log in.";
+    else if (mode == "up" && !data.session) { $("lgPw").value = ""; setMode("in"); showPopup("All set! Check your inbox to verify your email."); }
     else { $("lgPw").value = ""; $("lgMsg").textContent = ""; }   // สำเร็จ -> gate() จะปิดหน้านี้เอง
   } catch (e) { $("lgMsg").textContent = "Something went wrong. Try again."; }
   $("lgGo").disabled = false;
