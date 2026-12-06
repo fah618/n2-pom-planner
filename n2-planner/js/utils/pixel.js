@@ -15,3 +15,6 @@ export function px(R, C, w) {
 
 export const treat = (i, w) => px(TR[i % 3][0], TR[i % 3][1], w);
 export const spr = (k, w) => px(WN[k][0], WN[k][1], w);
+
+/* เงาทึบสีเดียวของ sprite (ใช้กับร่างที่ยังไม่ปลดล็อก) */
+export const pxMono = (R, C, w, color) => px(R, Object.fromEntries(Object.keys(C).map(k => [k, color])), w);

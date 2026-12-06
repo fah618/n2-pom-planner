@@ -16,7 +16,7 @@ export function renderToday() {
   $("phaseNow").textContent = `Now on Level ${pi + 1} · ${PH[pi][0]} (${PH[pi][1]})`;
 
   const td = S.done[today()] || [];
-  $("tasks").innerHTML = TK.map(t => `<label class="task"><input type="checkbox" data-k="${t.k}" ${td.includes(t.k) ? "checked" : ""}><svg class="hbox ${td.includes(t.k) && t.k == pk ? "pop" : ""}" viewBox="0 0 24 24"><path d="${HT}"/></svg><div><b>${t.t} <span class="tag">${t.m} min</span></b><span>${t.d}</span></div></label>`).join("");
+  $("tasks").innerHTML = TK.map(t => `<label class="task${td.includes(t.k) ? " done" : ""}"><input type="checkbox" data-k="${t.k}" ${td.includes(t.k) ? "checked disabled" : ""}><svg class="hbox ${td.includes(t.k) && t.k == pk ? "pop" : ""}" viewBox="0 0 24 24"><path d="${HT}"/></svg><div><b>${t.t} <span class="tag">${t.m} min</span></b><span>${t.d}</span></div></label>`).join("");
   $("todayStat").textContent = `${td.length}/5 · treats ${inv()}${td.length == 5 ? " · All clear, nice!" : ""}`;
 
   /* streak = จำนวนวันติดกันที่ทำ ≥ 3 quest */
@@ -50,21 +50,24 @@ function setDone(k, on) {
 export function initToday(onChange) {
   rerender = onChange;
 
-  /* quest ที่มีจับเวลา: กด = เปิดหน้านับถอยหลัง (ถ้าเสร็จแล้วกด = ยกเลิกติ๊ก)
+  /* quest ที่มีจับเวลา: กด = เปิดหน้านับถอยหลัง (ถ้าเสร็จแล้วกดไม่ได้อีก จนกว่าจะขึ้นวันใหม่)
      quest ที่ timer:false (Speaking) ใช้ checkbox ติ๊กได้เลยเหมือนเดิม */
   $("tasks").addEventListener("click", e => {
     const row = e.target.closest(".task");
     if (!row) return;
     const k = row.querySelector("input").dataset.k;
     const task = TK.find(x => x.k == k);
-    if (task.timer === false) return;
+    if (task.timer === false) {
+      if ((S.done[today()] || []).includes(k)) e.preventDefault();   // กันเอาติ๊กออก
+      return;
+    }
     e.preventDefault();
-    if ((S.done[today()] || []).includes(k)) setDone(k, false);
-    else openTimer(task, () => setDone(k, true));
+    if ((S.done[today()] || []).includes(k)) return;   // ติ๊กแล้ว = ล็อกจนกว่าจะขึ้นวันใหม่
+    openTimer(task, () => setDone(k, true));
   });
 
   $("tasks").addEventListener("change", e => {
     const k = e.target.dataset.k;
-    if (k) setDone(k, e.target.checked);
+    if (k && e.target.checked) setDone(k, true);   // ติ๊กได้อย่างเดียว ไม่มีการเอาออก
   });
 }

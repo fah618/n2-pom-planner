@@ -56,6 +56,13 @@ export function openLogin() {
   $("login").hidden = false;
 }
 
+/* popup แจ้งเตือนในหน้าล็อกอิน (#lgPop) */
+function showPopup(text) {
+  $("lgPopText").textContent = text;
+  $("lgPop").hidden = false;
+  $("lgPopOk").onclick = () => { $("lgPop").hidden = true; };
+}
+
 async function submit() {
   const email = $("lgEmail").value.trim(), pw = $("lgPw").value;
   if (!email || !pw) { $("lgMsg").textContent = "Enter your email and password."; return; }

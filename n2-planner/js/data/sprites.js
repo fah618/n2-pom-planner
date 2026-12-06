@@ -3,7 +3,7 @@
 export const K = "#5a4540";
 
 /* ---- น้องหมา 3 ร่าง ---- */
-export const PUP = ['...kkk..kkkk....','ookwwwkkwwwwk...','.kwwwwwwwwwwwkk.','.kwwwwwwwwwwwwwk','kwwwwwwwwwwwwwwk','kwwwwwwwwwwwwwwk','kwwwwwwwwwwwwwwk','kwwwwkwwwwwkkwwk','kpppwwwwwwwwwpwk','kwwwwwwwkwwwwwwk','kwwwwwwkpkwwwwwk','.kwwwwwwwwwwwwk.','..kkwwwwwwwwkk..','....kkkkkkkk....'];
+export const PUP = ['...kkk..kkkk....','..kwwwkkwwwwk...','.kwwwwwwwwwwwkk.','.kwwwwwwwwwwwwwk','kwwwwwwwwwwwwwwk','kwwwwwwwwwwwwwwk','kwwwwwwwwwwwwwwk','kwwwwkwwwwwkwwwk','kwppwwwwwwwwppwk','kwwwwwwwkwwwwwwk','kwwwwwwkpkwwwwwk','.kwwwwwwwwwwwwk.','..kkwwwwwwwwkk..','....kkkkkkkk....'];
 export const PUP2 = ['...kkk..kkkk....','ookwwwkkwwwwk...','.kwwwwwwwwwwwkk.','.kwwwwwhwhwwwwwk','kwwwwwhhhhhwwwwk','kwwwwwwhhhwwwwwk','kwwwwwwwhwwwwwwk','kwwwwkwwwwwkkwwk','kpppwwwwwwwwwpwk','kwwwwwwwkwwwwwwk','kwwwwwwkpkwwwwwk','.kwwwwwwwwwwwwk.','..kkwwwwwwwwkk..','....kkkkkkkk....'];
 export const POM = ['..f.........f........','.fgf.......fgf.......','..f.........f........','..kk........kk.......','.kwkkkkkkkkkkwk......','.kwwkkkkkkkkwwk......','kwwwwwwwwwwwwwwk..kk.','kwwwwwwwfwwwwwwk.kffk','kwwwwwwfgfwwwwwkkwwwk','kwwwwwwwfwwwwwwkkwwwk','kwwwebwwwwebwwwkkwwwk','kwwwuuwwwwuuwwwkkwwwk','kwppcccckccccppk.kwwk','kwwwccckpkcccwwk..kk.','.kwwwwwwwwwwwwk......','..kwwwwwwwwwwk.......','..kkcccccccckk.......','....kkkkkkkk.........'];
 
@@ -26,3 +26,7 @@ export const WN = {
   star:  [['.w.','www','.w.'], { w: "#fff" }],
 };
 export const CH = [['..y..y..y..','..k..k..k..','.kkkkkkkkk.','..kyyyyyk..','...kyyyk...','....kyk....','.....k.....'], { k: K, y: "#ffd45e" }];
+
+/* ---- ไอคอนในหน้าต่าง Partner: กุญแจ + ประกาย ---- */
+export const LK = [['..kkkk..','.kk..kk.','.k....k.','.k....k.','kkkkkkkk','kkkkkkkk','kkk..kkk','kkk..kkk','kkkkkkkk','kkkkkkkk'], { k: "#fff" }];
+export const SPK = [['..k..','..k..','kkkkk','..k..','..k..'], { k: K }];

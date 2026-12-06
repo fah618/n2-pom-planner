@@ -46,9 +46,13 @@ function finish() {
   beep();
   $("tmPause").textContent = "Collect treat";
   $("tmQuit").hidden = true;
+  popup(false);
 }
 
+const popup = on => { $("tmPop").hidden = !on; };
+
 function close() {
+  popup(false);
   stopLoops();
   running = false;
   $("timer").hidden = true;
@@ -83,8 +87,14 @@ export function initTimer() {
     }
     update();
   };
+  /* Quit: ถ้าเริ่มนับไปแล้วให้ถามด้วย popup ในแอป (ไม่ใช้ confirm ของ browser) */
   $("tmQuit").onclick = () => {
-    if (!finished && remaining() < total - 1 && !confirm("Quit this timer? Your progress on this quest won’t count.")) return;
-    close();
+    if (!finished && remaining() < total - 1) popup(true);
+    else close();
   };
+  $("tmPopYes").onclick = close;
+  $("tmPopNo").onclick = () => popup(false);
+  document.addEventListener("keydown", e => {
+    if (e.key == "Escape" && !$("tmPop").hidden) popup(false);
+  });
 }

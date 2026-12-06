@@ -37,7 +37,7 @@
  </div>
  <h2>Today’s quests <span class="sub" id="todayStat"></span></h2>
  <div class="card" id="tasks"></div>
- <div class="sub">Tap a quest to start its timer (Speaking with Amiko you can just tick off). About 1.5 hours a day. On days off, add old exam papers if you feel like it.</div>
+ <div class="sub">Do your tasks to earn a treat!</div>
 </section>
 
 <section class="pg" id="p-pet">
@@ -106,6 +106,27 @@
   <div class="big tm-time" id="tmTime">00:00</div>
   <div class="bar"><i id="tmBar"></i></div>
   <div class="tm-btns"><button class="btn" id="tmPause">Pause</button><button class="btn sm" id="tmQuit">Quit</button></div>
+ </div>
+ <div class="tm-pop" id="tmPop" hidden>
+  <div class="tm-popbox">
+   <div class="tm-poptx">Quit this timer? Your progress on this quest won’t count.</div>
+   <div class="tm-popbtns"><button class="btn" id="tmPopNo">Keep going</button><button class="btn sm" id="tmPopYes">Quit</button></div>
+  </div>
+ </div>
+</div>
+
+<!-- popup Partner (กดปุ่ม Preview forms ในหน้า Pup) -->
+<div class="pv" id="pvPop" hidden>
+ <div class="pv-box">
+  <div class="pv-hd">
+   <span class="pv-mini" id="pvMini"></span>
+   <div class="pv-title">Partner</div>
+   <button class="pv-x" id="pvX" aria-label="Close">X</button>
+  </div>
+  <div class="pv-body">
+   <div class="pv-sub"><span class="pv-h" id="pvH1"></span>Feed Treats to Level Up<span class="pv-h" id="pvH2"></span></div>
+   <div class="pv-grid" id="pvGrid"></div>
+  </div>
  </div>
 </div>
 
