@@ -10,3 +10,4 @@
 .tm-popbox{width:100%;max-width:320px;background:var(--card);border:4px solid var(--ink);box-shadow:0 0 0 4px #fff,5px 5px 0 4px var(--acc);padding:20px 16px;text-align:center}
 .tm-poptx{margin-bottom:16px;line-height:1.4}
 .tm-popbtns{display:flex;gap:12px;justify-content:center;align-items:center}
+.tm-popbtns .btn.sm{background:#fff;color:var(--ink)}   /* Quit = ปุ่มรอง สีขาว */
