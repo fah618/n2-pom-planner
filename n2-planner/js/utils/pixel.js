@@ -17,4 +17,6 @@ export const treat = (i, w) => px(TR[i % 3][0], TR[i % 3][1], w);
 export const spr = (k, w) => px(WN[k][0], WN[k][1], w);
 
 /* น้องหมาจากไฟล์ SVG (img = path ไฟล์, w = ความกว้าง px) */
-export const pup = (img, w) => `<img class="pup" src="${img}" width="${w}" alt="" draggable="false">`;
+/* PUP_V = เลขเวอร์ชันของรูป: แก้ไฟล์ SVG แล้วเพิ่มเลขนี้ทีละ 1 เพื่อบังคับให้เบราว์เซอร์โหลดรูปใหม่ */
+const PUP_V = 2;
+export const pup = (img, w) => `<img class="pup" src="${img}?v=${PUP_V}" width="${w}" alt="" draggable="false">`;
