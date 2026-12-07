@@ -1,8 +1,8 @@
 import { $ } from "../utils/dom.js";
 import { iso, today, day } from "../utils/date.js";
 import { HT } from "../utils/pixel.js";
-import { S, save, phase, inv } from "../data/state.js";
-import { PH, TK } from "../data/tasks.js";
+import { S, save } from "../data/state.js";
+import { TK } from "../data/tasks.js";
 import { burst, confetti } from "../components/effects.js";
 import { openTimer } from "../components/timer.js";
 
@@ -12,12 +12,9 @@ export function renderToday() {
   const tot = Math.max(1, day(S.start, S.exam));
   $("days").textContent = Math.max(0, day(today(), S.exam));
   $("timebar").style.width = Math.min(100, Math.max(0, day(S.start, today()) / tot * 100)) + "%";
-  const pi = phase();
-  $("phaseNow").textContent = `Now on Level ${pi + 1} · ${PH[pi][0]} (${PH[pi][1]})`;
 
   const td = S.done[today()] || [];
   $("tasks").innerHTML = TK.map(t => `<label class="task${td.includes(t.k) ? " done" : ""}"><input type="checkbox" data-k="${t.k}" ${td.includes(t.k) ? "checked disabled" : ""}><svg class="hbox ${td.includes(t.k) && t.k == pk ? "pop" : ""}" viewBox="0 0 24 24"><path d="${HT}"/></svg><div><b>${t.t} <span class="tag">${t.m} min</span></b><span>${t.d}</span></div></label>`).join("");
-  $("todayStat").textContent = `${td.length}/5 · treats ${inv()}${td.length == 5 ? " · All clear, nice!" : ""}`;
 
   /* streak = จำนวนวันติดกันที่ทำ ≥ 3 quest */
   let st = 0, d = new Date();
