@@ -16,10 +16,12 @@ export function renderPet() {
   $("grow").style.width = (nx ? (f - s.at) / (nx.at - s.at) * 100 : 100) + "%";
   $("full").style.width = fl + "%";
   $("fullTx").textContent = fl + "%";
-  $("inv").innerHTML = n
-    ? Array.from({ length: Math.min(n, 8) }, (_, j) => treat(f + j, 26)).join("") + (n > 8 ? " +" + (n - 8) : "")
-    : "None yet. Clear a quest first!";
-  $("feed").disabled = !n || fl >= 100;
+  /* ช่องขนม: กดขนมในช่องเพื่อให้อาหาร (ช่องว่างเติมให้ครบอย่างน้อย 4 ช่อง) */
+  const full = fl >= 100, shown = Math.min(n, 8), slots = Math.max(4, shown + (shown % 4 ? 4 - shown % 4 : 0));
+  $("inv").innerHTML = Array.from({ length: slots }, (_, j) => j < shown
+    ? `<button class="tile" data-j="${j}" aria-label="Feed this treat"${full ? " disabled" : ""}>${treat(f + j, 48)}</button>`
+    : `<div class="tile empty"></div>`).join("");
+  $("invHint").textContent = !n ? "Clear a quest to earn treats!" : full ? "I’m full! Try again later" : `${n} treat${n > 1 ? "s" : ""} · tap one to feed`;
 
   const M = fl < 25 ? MSG.hungry : fl < 60 ? MSG.ok : MSG.happy;
   $("bub").textContent = M[Math.floor(Date.now() / 36e5) % 4];
@@ -55,8 +57,14 @@ export function initPet(onChange) {
   $("pvPop").addEventListener("click", e => { if (e.target == $("pvPop")) closePartner(); });
   document.addEventListener("keydown", e => { if (e.key == "Escape") closePartner(); });
 
-  $("feed").onclick = () => {
-    if (!inv()) return;
+  /* กดขนมในช่อง = ให้อาหาร 1 ชิ้น */
+  $("inv").addEventListener("click", e => {
+    const t = e.target.closest(".tile[data-j]");
+    if (!t || t.disabled || !inv() || fullNow() >= 100) return;
+    feed(+t.dataset.j);
+  });
+
+  function feed(j) {
     const s0 = stage(), ti = S.fed || 0;
     S.fv = Math.min(100, fullNow() + 25);
     S.ft = Date.now();
@@ -64,7 +72,7 @@ export function initPet(onChange) {
     save();
     onChange();
     const p = $("pet");
-    drop(p, ti);
+    drop(p, ti + j);
     setTimeout(() => {
       p.animate([{ transform: "translateY(0)" }, { transform: "translateY(-20px)" }, { transform: "translateY(0)" }], { duration: 450, easing: "steps(4)" });
       burst(p);
@@ -75,5 +83,5 @@ export function initPet(onChange) {
         $("bub").textContent = "I grew up thanks to you!";
       }
     }, 350);
-  };
+  }
 }
