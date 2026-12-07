@@ -1,7 +1,9 @@
 /* ชิ้นส่วน UI ที่ใช้ซ้ำหลายหน้า */
-.card{background:var(--card);border:3px solid var(--ink);border-image:var(--f-card);padding:14px;margin:10px 0}
+.card{background:var(--card);border:3px solid var(--ink);border-image:var(--f-card);
+    padding:14px;margin:10px 0; border-radius:var(--r);}
 
-.btn{border:3px solid var(--ink);border-image:var(--f-btn);background:var(--acc);color:#fff;font:inherit;font-weight:400;padding:10px 18px}
+.btn{border:3px solid var(--ink);border-image:var(--f-btn);background:var(--acc);color:#fff;
+    font:inherit;font-weight:400;padding:10px 18px;border-radius:var(--r);}
 .btn:disabled{opacity:.45;border-image:var(--f-flat)}
 .btn:active:not(:disabled){transform:translate(3px,3px);border-image:var(--f-flat)}
 .btn.sec{background:#fff;color:var(--ink)}   /* ปุ่มรอง (secondary) = พื้นขาว ตัวหนังสือสีเข้ม */
@@ -10,7 +12,8 @@
 .bar{height:16px;border:3px solid var(--ink);border-image:var(--f-bar);background:#fff;margin-top:8px}
 .bar i{display:block;height:100%;width:0;background:repeating-linear-gradient(90deg,var(--acc) 0 8px,#f6b8c2 8px 12px)}
 
-.tag{display:inline-block;font-size:11px;padding:1px 7px;border:2px solid #c9805f;border-image:var(--f-tag);background:#fde8d9;color:#c9805f;font-weight:400}
+.tag{display:inline-block;font-size:11px;padding:1px 7px;border:2px solid #c9805f;
+    border-image:var(--f-tag);background:#fde8d9;color:#c9805f;font-weight:400;border-radius:var(--r);}
 
 /* เอฟเฟกต์ลอยบนหน้าจอ (หัวใจ / confetti / ขนมตก) */
 .fx{position:fixed;left:0;top:0;pointer-events:none;z-index:99}
