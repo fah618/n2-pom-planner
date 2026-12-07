@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg id="Layer_3" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 27.94 21.18"><metadata><?xpacket begin="" id="W5M0MpCehiHzreSzNTczkc9d"?><x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="XMP Core 6.0.0"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><rdf:Description rdf:about="" xmlns:xmp="http://ns.adobe.com/xap/1.0/" xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmpMM:DocumentID="xmp.did:cb9f5498-bb58-4572-8043-8c369e6bfb9b" xmpMM:InstanceID="xmp.iid:cb9f5498-bb58-4572-8043-8c369e6bfb9b" dcterms:provenance="https://cai-manifests.adobe.com/manifests/urn-c2pa-c8d9f370-8de3-4d5c-a399-30b2ff070997-adobe"> </rdf:Description></rdf:RDF></x:xmpmeta>
+<svg id="Layer_3" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 27.94 21.18"><metadata><?xpacket begin="" id="W5M0MpCehiHzreSzNTczkc9d"?><x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="XMP Core 6.0.0"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><rdf:Description rdf:about="" xmlns:xmp="http://ns.adobe.com/xap/1.0/" xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmpMM:DocumentID="xmp.did:cb9f5498-bb58-4572-8043-8c369e6bfb9b" xmpMM:InstanceID="xmp.iid:cb9f5498-bb58-4572-8043-8c369e6bfb9b" dcterms:provenance="https://cai-manifests.adobe.com/manifests/urn-c2pa-52d2e687-02da-43ba-b450-ea60f5d5bdb3-adobe"> </rdf:Description></rdf:RDF></x:xmpmeta>
 <?xpacket end="w"?></metadata>
   <!-- Generator: Adobe Illustrator 30.8.2, SVG Export Plug-In . SVG Version: 2.1.4 Build 7)  -->
   <defs>
@@ -30,41 +30,21 @@
     </style>
   </defs>
   <g>
-    <rect class="st5" x="6.38" y="1" width="7.48" height="1"/>
-    <rect class="st5" x="6.38" y="2" width="8.48" height="1"/>
-    <rect class="st5" x="5.38" y="2.88" width="10.48" height="1"/>
-    <rect class="st4" x="3.5" y="3.88" width="12.35" height="1"/>
-    <rect class="st4" x="4.44" y="4.88" width="12.41" height="1"/>
+    <polygon class="st4" points="15.85 4.88 15.85 3.88 3.5 3.88 3.5 4.88 4.44 4.88 4.44 5.88 16.85 5.88 16.85 4.88 15.85 4.88"/>
     <rect class="st0" x="6" y="4.14" width="1" height="1"/>
     <rect class="st0" x="10.71" y="4.14" width="1" height="1"/>
-    <rect class="st0" x="3.44" y="5.85" width="21.5" height="1"/>
-    <rect class="st0" x="2.5" y="6.81" width="23.44" height="1"/>
-    <rect class="st0" x="3.49" y="7.77" width="22.45" height="1.06"/>
-    <rect class="st0" x="2.5" y="8.8" width="24.44" height="1.25"/>
-    <rect class="st0" x="1.5" y="9.69" width="24.44" height="1.25"/>
-    <rect class="st0" x="2.49" y="10.69" width="24.44" height="1.25"/>
-    <rect class="st0" x="3.29" y="11.86" width="24.44" height="1.13"/>
-    <rect class="st0" x="3.29" y="12.92" width="22.65" height="1.13"/>
-    <rect class="st0" x="3.23" y="14.74" width="22.66" height="1.06"/>
-    <rect class="st0" x="4.5" y="15.7" width="20.44" height="1.24"/>
-    <rect class="st0" x="5.39" y="16.82" width="17.55" height="1.12"/>
-    <rect class="st0" x="5.5" y="17.44" width="8.35" height="1.12"/>
-    <rect class="st0" x="8.92" y="18.44" width="4.8" height="1.12"/>
     <rect class="st4" x="8.95" y="18.88" width="2.69" height="1.12"/>
-    <rect class="st0" x="16.3" y="17.88" width="3.64" height="1.12"/>
     <rect class="st4" x="16.98" y="18.82" width="2.04" height="1.12"/>
-    <rect class="st0" x="20.59" y="17.82" width="2.04" height="1.12"/>
     <rect class="st4" x="6.52" y="18.56" width="1.5" height="1.61"/>
-    <rect class="st0" x="2.49" y="13.75" width="23.43" height="1.13"/>
-    <rect class="st5" x="17.85" y="4.88" width="6.05" height="1"/>
-    <rect class="st4" x="16.85" y="5.81" width="8.08" height="2"/>
-    <rect class="st5" x="18.64" y="4.05" width="4.33" height="1"/>
-    <rect class="st4" x="24.92" y="6.81" width="1.02" height="1"/>
+    <polygon class="st0" points="27.73 11.86 26.93 11.86 26.93 10.69 25.94 10.69 25.94 10.05 26.94 10.05 26.94 8.8 25.94 8.8 25.94 7.81 25.94 7.77 25.94 6.81 24.94 6.81 24.94 5.85 3.44 5.85 3.44 6.81 2.5 6.81 2.5 7.81 3.49 7.81 3.49 8.8 2.5 8.8 2.5 9.69 1.5 9.69 1.5 10.94 2.49 10.94 2.49 11.94 3.29 11.94 3.29 12.92 3.29 12.99 3.29 13.75 2.49 13.75 2.49 14.88 3.23 14.88 3.23 15.8 4.5 15.8 4.5 16.94 5.39 16.94 5.39 17.94 5.5 17.94 5.5 18.56 8.92 18.56 8.92 19.56 13.72 19.56 13.72 18.56 13.85 18.56 13.85 17.94 16.3 17.94 16.3 19 19.94 19 19.94 17.94 20.59 17.94 20.59 18.94 22.63 18.94 22.63 17.94 22.94 17.94 22.94 16.94 24.94 16.94 24.94 15.8 25.89 15.8 25.89 14.88 25.92 14.88 25.92 14.05 25.94 14.05 25.94 12.99 27.73 12.99 27.73 11.86"/>
+    <polygon class="st4" points="24.93 6.81 24.93 5.81 16.85 5.81 16.85 7.81 24.92 7.81 24.93 7.81 25.94 7.81 25.94 6.81 24.93 6.81"/>
     <rect class="st4" x="24.94" y="7.8" width="1.02" height="1"/>
     <rect class="st4" x="23.92" y="8.8" width="1.02" height="1"/>
-    <rect class="st4" x="22.89" y="7.83" width="1.02" height="1"/>
-    <rect class="st5" x="20.89" y="5.81" width="1.02" height="1"/>
-    <rect class="st5" x="9.11" y="3.88" width="1.02" height="1"/>
+    <rect class="st4" x="22.89" y="7.81" width="1.02" height="1"/>
+    <g>
+      <polygon class="st5" points="14.86 2 13.86 2 13.86 1 6.38 1 6.38 2 6.38 2.88 5.38 2.88 5.38 3.88 9.11 3.88 9.11 4.88 10.13 4.88 10.13 3.88 15.86 3.88 15.86 2.88 14.86 2.88 14.86 2"/>
+      <polygon class="st5" points="23.9 4.88 22.97 4.88 22.97 4.05 18.64 4.05 18.64 4.88 17.85 4.88 17.85 5.88 20.89 5.88 20.89 6.81 21.91 6.81 21.91 5.88 23.9 5.88 23.9 4.88"/>
+    </g>
   </g>
   <rect class="st1" x="3.5" y="4.88" width="1" height="1"/>
   <rect class="st1" x="6.38" y="5.62" width="1" height="1"/>
@@ -81,12 +61,12 @@
   <rect class="st1" x="13.85" y="6.15" width="1" height="1"/>
   <rect class="st1" x="13.85" y="8.99" width="1" height="1"/>
   <rect class="st1" x="12.85" y="7.1" width="1" height="1.9"/>
-  <rect class="st1" x="14.85" y="7.15" width="1" height="1.84" transform="translate(30.71 16.15) rotate(-180)"/>
-  <rect class="st1" x="15.85" y="6.15" width="1" height="1" transform="translate(32.71 13.31) rotate(-180)"/>
-  <rect class="st1" x="15.85" y="8.99" width="1" height="1" transform="translate(32.71 18.98) rotate(-180)"/>
-  <rect class="st1" x="16.85" y="10.02" width="1" height="1" transform="translate(34.71 21.04) rotate(-180)"/>
-  <rect class="st1" x="12.85" y="9.99" width="1" height="1" transform="translate(26.71 20.98) rotate(-180)"/>
-  <rect class="st1" x="16.85" y="7.15" width="1" height="1.84" transform="translate(34.71 16.15) rotate(-180)"/>
+  <rect class="st1" x="14.86" y="7.16" width="1" height="1.84"/>
+  <rect class="st1" x="15.86" y="6.16" width="1" height="1"/>
+  <rect class="st1" x="15.86" y="8.99" width="1" height="1"/>
+  <rect class="st1" x="16.86" y="10.02" width="1" height="1"/>
+  <rect class="st1" x="12.86" y="9.99" width="1" height="1"/>
+  <rect class="st1" x="16.86" y="7.16" width="1" height="1.84"/>
   <rect class="st2" x="12.98" y="2.55" width="1" height="1"/>
   <rect class="st2" x="11.98" y="3.55" width="1" height="1"/>
   <rect class="st2" x="12.98" y="4.55" width="1" height="1"/>
@@ -136,7 +116,7 @@
   <rect class="st1" x="12.85" width="1" height="1"/>
   <rect class="st1" x="8.38" y="1" width="2.48" height="1"/>
   <rect class="st1" x="3.5" y="2.88" width="1.88" height="1"/>
-  <rect class="st1" x="4.94" y="1.44" width="1.88" height="1" transform="translate(3.94 7.82) rotate(-90)"/>
+  <rect class="st1" x="5.38" y="1" width="1" height="1.88"/>
   <rect class="st1" x="2.5" y="5.81" width="1" height="1"/>
   <rect class="st1" x="1.5" y="6.81" width="1" height="1"/>
   <rect class="st1" x="2.5" y="7.81" width="1" height="1"/>
@@ -153,7 +133,7 @@
   <rect class="st1" x="9.01" y="19.18" width="1" height="1.79"/>
   <rect class="st1" x="4.5" y="16.8" width="1" height="1.75"/>
   <rect class="st1" x="5.52" y="18.55" width="1" height="1.63"/>
-  <rect class="st1" x="10.33" y="19.63" width="1" height="1.63" transform="translate(31.27 9.62) rotate(90)"/>
+  <rect class="st1" x="10.01" y="19.95" width="1.63" height="1"/>
   <rect class="st1" x="8.01" y="18.55" width="1" height="1.63"/>
   <rect class="st1" x="6.52" y="20.18" width="1.5" height="1"/>
   <rect class="st1" x="7.88" y="6.31" width="1" height="1"/>
