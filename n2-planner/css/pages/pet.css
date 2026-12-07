@@ -78,3 +78,11 @@
 .pv-pill.have{background:#f6b8c2}
 .pv-pill.on{background:var(--acc)}
 .pv-need{margin-top:2px;font-size:11px;color:var(--mute)}
+
+/* ช่องขนม (กดขนมเพื่อให้อาหาร) */
+.tgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}
+.tile{aspect-ratio:1;display:grid;place-items:center;padding:0;font:inherit;background:var(--acc2);border:3px solid var(--line);box-shadow:3px 3px 0 var(--line);border-radius:0;cursor:pointer}
+.tile svg{display:block;max-width:80%;height:auto}
+.tile:active:not(:disabled){transform:translate(3px,3px);box-shadow:none}
+.tile:disabled{opacity:.5;cursor:default;box-shadow:none}
+.tile.empty{background:transparent;border-style:dashed;box-shadow:none;cursor:default}
